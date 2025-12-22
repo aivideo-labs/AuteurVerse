@@ -1,0 +1,25 @@
+{
+  "project": "AuteurVerse",
+  "run_id": "run-demo-001",
+  "model": "example-model-v1",
+  "inputs": [
+    {
+      "id": "shot-001",
+      "prompt": "A slow dolly zoom on a character standing in the rain, cinematic lighting.",
+      "source_video": null,
+      "duration_s": 4.0,
+      "resolution": "1024x576",
+      "fps": 24,
+      "tags": ["camera", "cinematic"]
+    },
+    {
+      "id": "shot-002",
+      "prompt": "A character turns around and smiles, outfit stays consistent.",
+      "source_video": null,
+      "duration_s": 3.0,
+      "resolution": "1024x576",
+      "fps": 24,
+      "tags": ["acting", "consistency"]
+    }
+  ]
+}

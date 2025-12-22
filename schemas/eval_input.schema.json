@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EvaluationInput",
+  "type": "object",
+  "required": ["run_id", "model", "inputs"],
+  "properties": {
+    "project": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "prompt"],
+        "properties": {
+          "id": {"type": "string"},
+          "prompt": {"type": "string"},
+          "source_video": {"type": ["string", "null"]},
+          "duration_s": {"type": ["number", "null"]},
+          "resolution": {"type": ["string", "null"]},
+          "fps": {"type": ["integer", "null"]},
+          "tags": {
+            "type": "array",
+            "items": {"type": "string"}
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
